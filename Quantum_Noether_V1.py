@@ -85,9 +85,9 @@ from qiskit.quantum_info import Statevector
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_2988.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_plus_1744.csv"),
+    Path("/data/loto7_4732_k97.csv"),
+    Path("/data/loto7_4732_k97_loto_2988.csv"),
+    Path("/data/loto7_4732_k97_loto_plus_1744.csv"),
 )
 
 
@@ -1218,7 +1218,7 @@ Test NLL: 16.554775
 Zavrsno ucenje: svi istorijski prelazi, ukljucujuci poslednje kolo.
 NEXT: eliminacija stanja jezgra i tacna dinamicka optimizacija.
 Poslednje kolo: [2, 7, 19, 24, 31, 34, 38]
-NEXT: [6, 7, 13, 14, 28, 34, 36]
+NEXT: [6, x, 13, y, 28, z, 36]
 
 CSV: loto7_4732_k97_loto_2988.csv
 Ucenje: stepen=2 | nezavisni clanovi=66 | reg=0.03.
@@ -1231,7 +1231,7 @@ Test NLL: 16.578127
 Zavrsno ucenje: svi istorijski prelazi, ukljucujuci poslednje kolo.
 NEXT: eliminacija stanja jezgra i tacna dinamicka optimizacija.
 Poslednje kolo: [8, 13, 27, 29, 30, 33, 38]
-NEXT: [1, 5, 8, 23, 27, 29, 37]
+NEXT: [1, x, 8, y, 27, z, 37]
 
 CSV: loto7_4732_k97_loto_plus_1744.csv
 Ucenje: stepen=2 | nezavisni clanovi=66 | reg=0.03.
@@ -1244,7 +1244,7 @@ Test NLL: 16.602264
 Zavrsno ucenje: svi istorijski prelazi, ukljucujuci poslednje kolo.
 NEXT: eliminacija stanja jezgra i tacna dinamicka optimizacija.
 Poslednje kolo: [2, 7, 19, 24, 31, 34, 38]
-NEXT: [1, 2, 21, 30, 32, 34, 38]
+NEXT: [1, x, 21, y, 32, z, 38]
 """
 
 
